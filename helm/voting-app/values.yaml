@@ -1,12 +1,12 @@
 vote:
-  image: voting-vote
-  tag: v1
+  image: ghcr.io/ridhimavig/voting-vote
+  tag: f890aadee7bf68e93d1f21f97943647656db69ec
   replicas: 1
   port: 5000
 
 worker:
-  image: voting-worker
-  tag: v1
+  image: ghcr.io/ridhimavig/voting-worker
+  tag: f890aadee7bf68e93d1f21f97943647656db69ec
   replicas: 1
 
 redis:
@@ -22,7 +22,7 @@ postgres:
   port: 5432
 
 result:
-  image: voting-result
-  tag: v1
+  image: ghcr.io/ridhimavig/voting-result
+  tag: f890aadee7bf68e93d1f21f97943647656db69ec
   replicas: 1
   port: 5001
