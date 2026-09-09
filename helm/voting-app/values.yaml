@@ -1,0 +1,28 @@
+vote:
+  image: voting-vote
+  tag: v1
+  replicas: 1
+  port: 5000
+
+worker:
+  image: voting-worker
+  tag: v1
+  replicas: 1
+
+redis:
+  image: redis
+  tag: 7-alpine
+  replicas: 1
+  port: 6379
+
+postgres:
+  image: postgres
+  tag: 16-alpine
+  replicas: 1
+  port: 5432
+
+result:
+  image: voting-result
+  tag: v1
+  replicas: 1
+  port: 5001
